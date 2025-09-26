@@ -1,0 +1,195 @@
+body {
+    font-family: 'Quicksand', sans-serif;
+    color: #333;
+}
+
+.titulos {
+    font-family: "Roboto Slab", serif;
+    font-weight: bold;
+    color: rgb(70, 44, 5);
+}
+
+.menuprincipal {
+    background-color: rgb(234, 241, 247);
+}
+
+.menu123 {
+    background-color: #f8cbe2;
+}
+#hero {
+    background-image: url('../img/Frame1.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 500px;
+}
+
+
+a.nav-link {
+    color: #555;
+}
+
+
+
+.btn-primary {
+    background-color: #d63384;
+    border: none;
+}
+
+
+
+
+
+.roboto-slab-uniquifier {
+    font-family: "Roboto Slab", serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+    color: rgb(70, 44, 5);
+}
+
+.roboto-slab-uniquifier2 {
+     font-family: "Roboto Slab", serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+    color: rgb(255, 255, 255);
+
+    
+
+}
+
+.roboto-slab-1 {
+    font-family: "Roboto Slab", serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+    color: rgb(70, 44, 5);
+    font-size: 20px;
+}
+
+.roboto-slab- {
+    font-family: "Roboto Slab", serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+    color: rgb(70, 44, 5);
+    font-size: 20px;
+}
+
+
+
+
+.btn-yellow {
+    background-color: #f4d35e;
+    color: #333;
+    border: none;
+    font-weight: 600;
+    padding: 50px 50px;
+    border-radius: 8px;
+
+
+}
+
+.margen-arriba-y-abajo-60 {
+    padding-top: 60px;
+    padding-bottom: #106eea;
+}
+
+.textos1 {
+    color: black;
+    font-size: 20px;
+
+}
+
+#hero2 {
+
+    background-image: url('../img/fondo114.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 500px;
+
+
+}
+
+
+.footer2 {
+    font-size: 15px;
+    background-color: rgb(199, 199, 255);
+    padding-bottom: 50px;
+    padding-top: 50px;
+    font-weight: bold;
+    padding-left: 50px;
+}
+
+
+.lefttext {
+    align-items: left;
+
+}
+
+
+.textp {
+    text-overflow: inherit;
+}
+
+.card {
+    background-color: rgb(224, 171, 180);
+}
+
+.lilita-one-regular {
+    font-family: "Lilita One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size:20px;
+}
+
+#hero3 {
+
+    background-image: url('../img/flakesfondo.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 800px;
+
+
+}
+
+
+#hero4 {
+
+    background-image: url('../img/filimiafondo2.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 1800px;
+
+
+}
+
+#hero5 {
+
+    background-image: url('../img/tempomarefondo.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 1200px;
+
+
+}
+
+#hero6 {
+
+    background-image: url('../img/audifonos.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 1200px;
+
+
+}
+
+
+
+.menu2{
+    background-color: #7a3457;
+}
+
+.textmenu {
+    color:white;
+}
